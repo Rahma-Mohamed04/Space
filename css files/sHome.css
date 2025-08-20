@@ -1,0 +1,67 @@
+body {
+    font-family: sans-serif, Arial, Helvetica;
+    margin: 0;
+    background-image: url(../imgs/pexels-photo-12990385.jpeg);
+    background-repeat: no-repeat;
+    background-size: 1600px 900px;
+}
+
+header {
+    background-color: rgba(119, 85, 255, 0.611);
+    display: flex;
+}
+
+#logo {
+    width: 60%;
+}
+
+#logo img {
+    width: 50px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+li {
+    list-style-type: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 10px;
+}
+
+a[href="home.html"] {
+    text-decoration: underline;
+    color: aliceblue;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(27, 0, 53);
+}
+
+a:hover {
+    font-weight: bold;
+    position: relative;
+    bottom: 3px;
+}
+
+main {
+    color: white;
+}
+
+main div {
+    width: 40%;
+    padding: 30px;
+    margin: 100px;
+    margin-left: 200px;
+    font-size: 20px;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+main h3,
+p,
+h4 {
+    opacity: 0.75;
+}

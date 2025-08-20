@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="imgs/643059-200.png" />
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css files/sContact.css">
+  </head>
+  <body>
+    <header>
+      <div id="logo">
+        <img src="imgs/643059-200.png" alt="logo" />
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="planets.html">Planets</a></li>
+          <li><a href="sun.html">Sun</a></li>
+          <li><a href="Moon.html">Moon</a></li>
+          <li><a href="galaxy.html">Galaxy</a></li>
+          <li><a href="contact_Us.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <form>
+        <fieldset>
+          <legend>Contact Us</legend>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" />
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" />
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" />
+
+          <label for="gender">Gender</label>
+          <input type="radio" value="male" id="male" name="Gender" checked />
+          <label for="male">Male</label>
+          <input type="radio" value="female" id="female" name="Gender" />
+          <label for="female">Female</label>
+
+          <label for="massage">Massage</label>
+          <textarea name="massage" id="massage" cols="39" rows="5"></textarea>
+          <button type="submit">Send</button>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>

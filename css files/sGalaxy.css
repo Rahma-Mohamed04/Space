@@ -1,0 +1,89 @@
+body {
+    font-family: sans-serif, Arial, Helvetica;
+    margin: 0;
+    background-image: url(../imgs/photo-1524334228333-0f6db392f8a1.jpeg);
+    background-repeat: no-repeat;
+    background-size: 1600px 900px;
+}
+
+header {
+    background-color: rgba(119, 85, 255, 0.611);
+    display: flex;
+}
+
+#logo {
+    width: 60%;
+}
+
+#logo img {
+    width: 50px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.list li,
+nav li {
+    list-style-type: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 10px;
+}
+
+nav a[href="galaxy.html"] {
+    text-decoration: underline;
+    color: aliceblue;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(27, 0, 53);
+}
+
+a:hover {
+    font-weight: bold;
+    position: relative;
+    bottom: 3px;
+}
+
+main {
+    color: white;
+    display: flex;
+    margin-top: 50px;
+    margin-left: 40px;
+}
+
+.planet_image {
+    margin-top: 10px;
+    width: 600px;
+}
+
+.planet_image img {
+    margin-top: 50px;
+    width: 500px;
+    animation-name: galaxy;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+}
+
+.info {
+    font-size: 20px;
+    margin-top: 150px;
+    margin-left: 70px;
+    width: 500px;
+}
+
+.info h1 {
+    margin-bottom: 40px;
+}
+
+@keyframes galaxy {
+    0% {
+        translate: 0 0;
+    }
+
+    100% {
+        margin-top: 30px;
+    }
+}

@@ -1,0 +1,115 @@
+body {
+    font-family: sans-serif, Arial, Helvetica;
+    margin: 0;
+    background-image: url(../imgs/photo-1524334228333-0f6db392f8a1.jpeg);
+    background-repeat: no-repeat;
+    background-size: 1600px 900px;
+}
+
+header {
+    background-color: rgba(119, 85, 255, 0.611);
+    display: flex;
+}
+
+#logo {
+    width: 60%;
+}
+
+#logo img {
+    width: 50px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.list li,
+nav li {
+    list-style-type: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 10px;
+}
+
+nav a[href="planets.html"] {
+    text-decoration: underline;
+    color: aliceblue;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(27, 0, 53);
+}
+
+a:hover {
+    font-weight: bold;
+    position: relative;
+    bottom: 3px;
+}
+
+main {
+    color: white;
+    display: flex;
+    margin-top: 50px;
+    margin-left: 40px;
+}
+
+.list a {
+    color: rgb(199, 95, 255);
+}
+
+.planet_image {
+    margin: 60px;
+}
+
+.planet_image img {
+    width: 500px;
+    animation-name: planet;
+    animation-iteration-count: infinite;
+    animation-duration: 40s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    animation-play-state: running;
+}
+
+.planet_image img:hover {
+    animation-play-state: paused;
+}
+
+a[href="mercury.html"] {
+    text-decoration: underline;
+}
+
+.info {
+    font-size: 20px;
+    margin-top: 100px;
+    margin-left: 70px;
+}
+
+.info li {
+    margin: 20px;
+}
+
+.info h1 {
+    margin-bottom: 40px;
+}
+
+a[href="neptune.html"] {
+    color: white;
+}
+
+@keyframes planet {
+    0% {
+        rotate: 0deg;
+    }
+
+    25% {
+        rotate: 90deg;
+    }
+
+    50% {
+        rotate: 180deg;
+    }
+
+    100% {
+        rotate: 360deg;
+    }
+}
